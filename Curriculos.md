@@ -4,4 +4,4 @@ Tenho 20 anos, possuo o ensino médio completo no Colégio Agostiniano São Jos�
 
 Nome: Mateus Ciancio
 
-Tenho 19 anos, Fiz o ensino médio completo no Colégio Arcádia, estou cursando o 4 semestre do curso de Sistemas de Informação no Mackenzie, meu objetivo é aprender mais sobre a minha área, e com ela me tornar um  profissional qualificado, não possuo inglês avançado porém pretendo aprender o mesmo, faço atualmente um curso do pacote Office Avançado ja faz 1 mês e a area que eu atualmente mais acho que irei seguir é algo relacionado á segurança.
+Tenho 19 anos, Fiz o ensino médio completo no Colégio Arcádia, estou cursando o 4 semestre do curso de Sistemas de Informação no Mackenzie, meu objetivo é aprender mais sobre a minha área, e com ela me tornar um  profissional qualificado, faço atualmente um curso do pacote Office Avançado já faz 1 mês e a área que eu atualmente mais acho que irei seguir é algo relacionado á segurança.
