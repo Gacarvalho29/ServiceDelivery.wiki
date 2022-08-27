@@ -1,0 +1,1 @@
+O tema do nosso projeto será um sistema de delivery de serviços. Nesse sistema o cliente seleciona um serviço e alguém é alocado para realizar a função para ele, o sistema ira envolver diversos trabalhos, como eletricista, pedreiro, jardineiro, motorista e etc.
