@@ -5,6 +5,7 @@ TIA: 32142293
 Tenho 20 anos, possuo o ensino médio completo no Colégio Agostiniano São José, atualmente(08/22) cursando o 4° semestre do curso de Sistemas de Informação na Universidade Presbiteriana Mackenzie, tenho como objetivo seguir na área de Desenvolvimento ou na área de Data Engineer, assim podendo trabalhar com grandes volumes de informações e dados, possuo inglês de nível avançado devido a ter estudado no Colégio Santa Amália Tatuapé, uma escola de currículo bilingue desde os meus 3 anos até meus 15 anos, minhas linguagem de programação preferidas são Java e SQL, atualmente atuo como trainee de Engenheiro de Dados.
 
 Nome: Mateus Ciancio
+
 TIA:32154941
 
 Tenho 19 anos, Fiz o ensino médio completo no Colégio Arcádia, estou cursando o 4 semestre do curso de Sistemas de Informação no Mackenzie, meu objetivo é aprender mais sobre a minha área, e com ela me tornar um  profissional qualificado, faço atualmente um curso do pacote Office Avançado já faz 1 mês e a área que eu atualmente mais acho que irei seguir é algo relacionado á segurança.
