@@ -1,4 +1,4 @@
-### Especificações de Casos de Uso.
+### Especificações de Casos de Uso:
 
 ![image](https://user-images.githubusercontent.com/85083155/190866527-ff469a21-a1e6-41c2-bd19-51d312ca36f7.png)
 
