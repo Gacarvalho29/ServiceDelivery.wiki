@@ -1,0 +1,3 @@
+### Nome: Louis Righi Bernardet
+TIA: 31928153
+Tenho 24 anos, fiz o ensino médio completo na escola Mobile, estou cursando o 4 semestre do curso de Sistemas de Informação no Mackenzie, tenho como objetivo seguir na área de Desenvolvimento ou na área de Segurança digital, sou fluente em ingles e tenho conhecimento intermediario em espanhol e frances. Gosto de me relacionar com pessoas novas e sempre exercitando a minha criatividade, Minhas linguagens de programação favoritas são Python e Java.
