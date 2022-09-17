@@ -1,4 +1,5 @@
-Especificações Caso de uso
-![image](https://user-images.githubusercontent.com/104361250/190867961-da052cef-301d-4e19-acc9-7b2de51e3048.png)
-![image](https://user-images.githubusercontent.com/104361250/190867976-b2e6bb6c-b168-4935-97ef-813cbbf1a026.png)
+Especificações Caso de uso:
+![image](https://user-images.githubusercontent.com/104361250/190868035-6c2c22f6-145e-45e5-bd72-06c7b987fc40.png)
+![image](https://user-images.githubusercontent.com/104361250/190868047-125be149-859e-46b1-bcf9-a7c6405cd202.png)
+
 
