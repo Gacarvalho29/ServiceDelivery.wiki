@@ -6,7 +6,7 @@
 ###  Prototipo:
 ![image](https://user-images.githubusercontent.com/104361250/198122322-af917a96-583e-43de-bdb4-417fbab890af.png)
 
-### Diagrama de Sequencia no Padrão GRASP
+### Diagrama de Sequencia no Padrão GRASP:
 
 ![image](https://user-images.githubusercontent.com/104361250/198392242-c3e2da76-5a2c-44d3-a268-6d6f7ae90e28.png)
 
