@@ -8,5 +8,10 @@
 
 ![image](https://user-images.githubusercontent.com/85083155/190866682-fb4731da-84f8-405b-883f-a2079f0ee751.png)
 
+### Diagrama de Sequencia:
+
+![image](https://user-images.githubusercontent.com/85083155/198906969-a02528b1-2930-4190-b24e-993a47820be2.png)
+
+
 
 
