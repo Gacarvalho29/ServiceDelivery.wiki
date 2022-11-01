@@ -10,6 +10,11 @@
 
 ![image](https://user-images.githubusercontent.com/104361250/198392242-c3e2da76-5a2c-44d3-a268-6d6f7ae90e28.png)
 
+### Diagrama de Classe de Pojeto
+
+![image](https://user-images.githubusercontent.com/104361250/199302107-cc4a5e6b-6c43-40b9-841c-21c88ac40c78.png)
+
+
 
 
 
