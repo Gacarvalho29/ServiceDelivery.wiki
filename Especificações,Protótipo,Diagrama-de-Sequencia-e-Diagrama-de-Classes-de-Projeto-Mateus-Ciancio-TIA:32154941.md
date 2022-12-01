@@ -12,7 +12,7 @@
 
 ### Diagrama de Classe de Pojeto
 
-![image](https://user-images.githubusercontent.com/104361250/205125878-40bf0aba-bdfe-4002-b297-b60f276f5119.png)
+![image](https://user-images.githubusercontent.com/104361250/205127038-7cb6b35b-fc7e-4516-9e6d-5b9f4c081ecf.png)
 
 
 
