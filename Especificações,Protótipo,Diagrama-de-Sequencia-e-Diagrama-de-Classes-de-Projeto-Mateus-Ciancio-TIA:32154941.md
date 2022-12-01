@@ -8,8 +8,7 @@
 
 ### Diagrama de Sequencia no Padrão GRASP:
 
-![image](https://user-images.githubusercontent.com/104361250/204906334-390a8075-b9b0-489e-9752-2a8ee7e6d78e.png)
-
+![image](https://user-images.githubusercontent.com/104361250/205121269-a921452b-4d0a-4d31-b572-bb256594b7d7.png)
 
 ### Diagrama de Classe de Pojeto
 
