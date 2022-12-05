@@ -12,6 +12,10 @@
 
 ![image](https://user-images.githubusercontent.com/85083155/205703631-1fe13294-fc59-4421-b819-9c4c91292d9d.png)
 
+# Diagrama de Classe de Projeto: 
+![image](https://user-images.githubusercontent.com/85083155/205706232-620e161e-aa2a-4662-866f-17a507ae7d7f.png)
+
+
 
 
 
