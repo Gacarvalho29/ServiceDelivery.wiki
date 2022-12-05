@@ -10,7 +10,7 @@
 
 # Diagrama de Sequencia:
 
-![image](https://user-images.githubusercontent.com/85083155/198906969-a02528b1-2930-4190-b24e-993a47820be2.png)
+![image](https://user-images.githubusercontent.com/85083155/205703631-1fe13294-fc59-4421-b819-9c4c91292d9d.png)
 
 
 
